@@ -1,5 +1,4 @@
 uploads = []
-outputs = []
 
 [[generated]]
 id = "mPPnZVHD9i8toOwStG_To"
@@ -30,3 +29,9 @@ id = "h49J5cRIVGVtPyoEaJlFX"
 uri = "file://artifacts/dhaba-br30/src/assets/images/paneer-tikka.png"
 type = "image"
 title = "Paneer Tikka"
+
+[[outputs]]
+id = "CxcEnPq6rckXmhnoHhcn9"
+uri = "file://dhaba-project.tar.gz"
+type = "unspecified"
+title = "Dhaba Project (tar.gz)"
