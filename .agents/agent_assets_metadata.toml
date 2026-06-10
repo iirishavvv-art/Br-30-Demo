@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "mPPnZVHD9i8toOwStG_To"
+uri = "file://artifacts/dhaba-br30/src/assets/images/butter-chicken.png"
+type = "image"
+title = "Butter Chicken"
+
+[[generated]]
+id = "jnrHNJx6dJddAyve-YHEB"
+uri = "file://artifacts/dhaba-br30/src/assets/images/dal-makhani.png"
+type = "image"
+title = "Dal Makhani"
+
+[[generated]]
+id = "WBUmL7dButa8iBbjxlM8F"
+uri = "file://artifacts/dhaba-br30/src/assets/images/tandoori-roti.png"
+type = "image"
+title = "Tandoori Roti Basket"
+
+[[generated]]
+id = "aWS-Ohyc8BO4eEARdnAJ4"
+uri = "file://artifacts/dhaba-br30/src/assets/images/chicken-biryani.png"
+type = "image"
+title = "Chicken Biryani"
+
+[[generated]]
+id = "h49J5cRIVGVtPyoEaJlFX"
+uri = "file://artifacts/dhaba-br30/src/assets/images/paneer-tikka.png"
+type = "image"
+title = "Paneer Tikka"
